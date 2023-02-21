@@ -40,6 +40,12 @@ CHESS HERO
    * When I am on the /forum/:id page:
       * I can view the content of the specific forum along with the comments from other users
 
+# Chess Games
+## Create/watch/play live games
+* As a logged in user, I want to be able to create chess games to play with other users
+* As a logged in user, I want to be able to update the state of the chess games as I make move on the chessboard
+* As a logged in user, I want to be able to watch any current live chess games
+* As a logged in user, I want to be able to do live messaging to the message box for that particular live game
 
 
 # Profile Page
@@ -47,8 +53,4 @@ CHESS HERO
 * As a user, I want to be able to view any profile page
 * As a logged in user, I want to be able to view my own page
    * I want to see my games history, my followers and followings, my private messages, and my ratings.
-# Chess Games
-## Create/watch/play live games
-* As a logged in user, I want to be able to create chess games to play with other users
-* As a logged in user, I want to be able to watch any current live chess games
-* As a logged in user, I want to be able to do live messaging to the message box for that particular live game
+
