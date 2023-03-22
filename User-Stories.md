@@ -36,6 +36,7 @@ CHESS HERO
    * I can create and submit a new forum.
 * As a logged in user, I want to be able to update a forum
 * As a logged in user, I want to be able to delete a forum
+   * I should be able to delete the Forum by clicking on a ‘delete’ button to successfully destroy the Forum.
 * As a user, I want to be able to view a forum
    * When I am on the /forum/:id page:
       * I can view the content of the specific forum along with the comments from other users
@@ -46,7 +47,14 @@ CHESS HERO
 * As a logged in user, I want to be able to update the state of the chess games as I make move on the chessboard
 * As a logged in user, I want to be able to watch any current live chess games
 * As a logged in user, I want to be able to do live messaging to the message box for that particular live game
-
+* As a logged-in user, I should be able to forfeit the match by clicking a button.
+   * I should see a forfeit button when the game has started.
+   * This should end the game successfully.
+   * Should redirect the user back to the lobby page.
+* As a logged in user, I should be able to keep track of the game state during the match.
+   * I should not be able to manipulate the board for the other player.
+   * All moves should persist across websockets and show up on both players' ends.
+   * There should be a message to indicate to the user whose turn it is for better user experience.
 
 # Profile Page
 ## View profiles
